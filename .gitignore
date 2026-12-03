@@ -1,0 +1,5 @@
+live.json
+statusline-last.json
+error.log
+.DS_Store
+__pycache__/

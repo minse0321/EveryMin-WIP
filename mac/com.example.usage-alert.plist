@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- __HOME__ 를 본인 홈 폴더(예: /Users/yourname)로 바꾼 뒤 ~/Library/LaunchAgents/ 에 넣는다 -->
+<plist version="1.0"><dict>
+ <key>Label</key><string>com.example.usage-alert</string>
+ <key>ProgramArguments</key><array>
+  <string>/usr/bin/python3</string>
+  <string>__HOME__/.claude/usage-alert/usage_alert.py</string>
+ </array>
+ <key>EnvironmentVariables</key><dict>
+  <key>WEEKLY_RESET</key><string>2026-12-06T00:00</string>
+ </dict>
+ <key>StartInterval</key><integer>300</integer>
+ <key>RunAtLoad</key><true/>
+ <key>StandardErrorPath</key><string>__HOME__/.claude/usage-alert/error.log</string>
+</dict></plist>
