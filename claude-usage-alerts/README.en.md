@@ -14,7 +14,7 @@ Every day at 9am and 5pm my phone tells me how much of my Claude Pro usage is le
 (12/3(목) 9시 기준)                          ← as of Thu 12/3, 9am
 ```
 
-Momd (맘디) is what I call my Claude assistant (Claude Mom → Momd), so the messages are in Korean. I built this with Claude Code.
+Momd (맘디) is the Claude agent that looks after all my other agents, like a mom keeping the house running (Claude Mom → Momd). The messages are in Korean. I built this with Claude Code.
 
 ## It started with one missing alert
 

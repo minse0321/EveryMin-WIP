@@ -14,7 +14,7 @@
 (12/3(목) 9시 기준)
 ```
 
-맘디는 내 Claude 비서 별명이다(Claude Mom → Momd). Claude Code와 같이 만들었다.
+맘디는 내 Claude 에이전트들을 전부 챙기고 관리하는 엄마 같은 역할이라 붙인 이름이다(Claude Mom → Momd). Claude Code와 같이 만들었다.
 
 ## 알림 하나가 안 와서 시작했다
 
