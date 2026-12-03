@@ -2,6 +2,8 @@
 
 [한국어](README.md) | **English**
 
+> A personal space for learning, building, and improving, one project at a time.
+
 **Every Min, Work In Progress.** A workshop for things I (Min) build because something bugged me or I got curious.
 
 When something in my day gets in the way, I try to fix it myself: automations, small tools, experiments. For each project I write down **why I built it, what I tried and where it broke, and how I got around it**. Everything here is a work in progress, so better ideas are always welcome.
